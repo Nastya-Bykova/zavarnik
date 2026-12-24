@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Заварник: чай как в детстве</title>
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <header>
+        <a class="logo" href="#top"><img class="logo__light" src="img/logo.svg" alt="Заварник"><img class="logo__brown" src="img/logo-brown.svg" alt="" aria-hidden="true"></a>
+        <nav>
+          <a class="nav-about" href="#why">о продукте</a>
+          <a class="nav-specs" href="#models">характеристики</a>
+          <a class="nav-how" href="#how">как работает</a>
+          <a class="nav-types" href="#types">виды чая</a>
+        </nav>
+      </header>
+  <main class="page">
+    <section class="hero" id="about">
+      <img class="hero__bg" src="img/hero.png" alt="Чайная машина «Заварник» наливает чай в стакан с подстаканником">
+
+      
+
+      <h1>Чай как <br>в детстве</h1>
+      <p>Многофункциональная машина <br>для быстрого и качественного <br>заваривания чая</p>
+      <a class="button" href="#order">Заказать</a>
+    </section>
+  </main>
+
+  <section class="brew" id="brew">
+    <div class="brew__stage">
+      <img class="machine" src="img/machine.svg" alt="Оранжевая чайная машина «Заварник»">
+      <h2>Качественное заваривание</h2>
+      <p class="brew__text">Заварник имеет функции для различия <br>видов чая, чтобы подобрать правильный <br>способ приготовления напитка</p>
+
+      <!-- data-x, data-y: смещение от финального места до кучки в центре (px макета) -->
+      <img class="photo photo--1" src="img/photo1.png" alt="Чеканный металлический узор" data-x="534" data-y="-46" data-mx="95" data-my="30">
+      <img class="photo photo--2" src="img/photo2.png" alt="Многоэтажка в лучах заката" data-x="-326" data-y="-33" data-mx="-95" data-my="30">
+      <img class="photo photo--3" src="img/photo3.png" alt="Бабушка с внучками за столом" data-x="465" data-y="-72" data-mx="100" data-my="-30">
+      <img class="photo photo--4" src="img/photo4.png" alt="Руки разворачивают конфету" data-x="-413" data-y="-101" data-mx="-100" data-my="-35">
+    </div>
+  </section>
+
+  <section class="moments">
+    <img class="moments__kitchen" src="img/kitchen.png" alt="Чайная машина «Заварник» на кухонной столешнице">
+    <div class="moments__card">
+      <img src="img/dinner.png" alt="Друзья за ужином при свечах">
+      <h2>Разделяйте тёплые <br>моменты с близкими</h2>
+      <p>не волнуясь о времени заваривания</p>
+      <a class="button button--light" href="#order">Заказать</a>
+    </div>
+  </section>
+
+  <section class="why" id="why">
+    <h2>Почему <img src="img/logo-orange.svg" alt="Заварник"></h2>
+    <p class="why__lead">Больше не нужно читать инструкции к чаю, <br>чтобы качественно его заварить</p>
+
+    <img class="why__photo" src="img/family.png" alt="Семья пьёт чай за столом у зимнего окна">
+    <img class="why__spoon" src="img/spoon.svg" alt="">
+
+    <!-- порядок в коде = порядок появления: слева, справа, слева -->
+    <div class="card card--1"><p>Помещается до 4х различных <br>видов чая, которые чаемашина <br>правильно приготовит</p></div>
+    <div class="card card--2"><p>На заваривание вкусного <br>и правильно приготовленного <br>чая уходит не больше 10 минут</p></div>
+    <div class="card card--3"><p>Не нужно иметь несколько <br>приспособлений, чтобы <br>заварить чай</p></div>
+  </section>
+
+  <section class="quote">
+    <blockquote>Я должен был пить много чая, ибо без него <br>не мог работать. Чай высвобождает те <br>возможности, которые дремлют в глубине <br>моей души.</blockquote>
+    <p class="quote__author">Лев Николаевич Толстой</p>
+    <img class="quote__cup" src="img/cup.svg" alt="">
+  </section>
+
+  <section class="kitchen" id="how">
+    <div class="video">
+      <video src="img/zavarnik.mp4" poster="img/video-poster.jpg" muted loop playsinline preload="metadata" aria-label="Видео о чайной машине «Заварник»"></video>
+      <button class="video__sound" type="button">Включить звук</button>
+    </div>
+  </section>
+
+  <section class="teas" id="types">
+    <h2>Разновидности чая <br>для чаемашины</h2>
+    <p class="teas__lead">Пробуй разные вкусы чая, созданные <br>командой Заварник</p>
+
+    <div class="tea-track"><div class="tea-slide"><img src="img/jar-b.png" alt="Банки чая «Васильковая нежность»" style="left:calc(202 * var(--u)); top:calc(326 * var(--u)); width:calc(340 * var(--u))">
+    <div class="tea" style="left:calc(113 * var(--u)); top:calc(795 * var(--u))">
+      <h3>Васильковая нежность</h3>
+      <p>Чай черный. <br>Состав: сушёное яблоко, лепестки <br>синего василька, гибискус, шиповник, <br>цветки мальвы, кусочки груши <br>и апельсиновая цедра</p>
+    </div></div>
+
+    <div class="tea-slide"><img src="img/mix-b.png" alt="Чайная смесь «Рубиновый сад»" style="left:calc(881 * var(--u)); top:calc(357 * var(--u)); width:calc(380 * var(--u))">
+    <div class="tea" style="left:calc(816 * var(--u)); top:calc(794 * var(--u))">
+      <h3>Рубиновый сад</h3>
+      <p>Чай красный. <br>Состав: каркаде (гибискус), сушёное <br>яблоко, шиповник, кусочки клубники, <br>чёрная смородина, лепестки розы <br>и апельсиновая цедра</p>
+    </div></div>
+
+    <div class="tea-slide"><img src="img/mix-a.png" alt="Чайная смесь «Лавандовый луг»" style="left:calc(155 * var(--u)); top:calc(1134 * var(--u)); width:calc(408.9 * var(--u))">
+    <div class="tea" style="left:calc(99 * var(--u)); top:calc(1525 * var(--u))">
+      <h3>Лавандовый луг</h3>
+      <p>Чай зеленый. <br>Состав: изюм, цветки лаванды, <br>лепестки мальвы, сушёное яблоко <br>и мята</p>
+    </div></div>
+
+    <div class="tea-slide"><img src="img/jar-a.png" alt="Банки чая «Чайная роза»" style="left:calc(939 * var(--u)); top:calc(1035 * var(--u)); width:calc(340 * var(--u))">
+    <div class="tea" style="left:calc(851 * var(--u)); top:calc(1520 * var(--u))">
+      <h3>Чайная роза</h3>
+      <p>Чай черный. <br>Состав: сбор с розой, жасмином, <br>мелиссой, цедрой цитрусовых, <br>иногда с ванилью</p>
+    </div></div>
+  </div>
+  </section>
+
+  <section class="emotions">
+    <div class="emotions__card">
+      <img src="img/cooking.png" alt="Друзья вместе готовят на кухне вечером">
+      <h2>Эмоции после <br>каждой кружки</h2>
+      <a class="button button--light" href="#order">Заказать</a>
+    </div>
+    <img class="emotions__closeup" src="img/closeup.svg" alt="Банки с чаем на оранжевой чайной машине крупным планом">
+  </section>
+
+  <section class="models" id="models" aria-label="Модели чайной машины" tabindex="0">
+    <h2><img src="img/logo-orange.svg" alt="Заварник"></h2>
+    <p class="models__lead">с любовью к каждой детали <br>под твой интерьер</p>
+    <div class="carousel">
+      <article class="model">
+        <img class="model__photo" src="img/model-white.png" alt="Заварник, цвет белый" draggable="false" style="left:17.12%; bottom:calc(35 * var(--u)); width:66.89%">
+        <div class="model__info">
+          <img src="img/name-white.png" alt="Белый">
+          <p>Белая классическая <br>4 вида чая <br>70х80 см</p>
+          <a class="button" href="#order">Заказать</a>
+        </div>
+      </article>
+      <article class="model">
+        <img class="model__photo" src="img/model-orange.png" alt="Заварник, цвет оранжевый" draggable="false" style="left:20.50%; bottom:calc(52 * var(--u)); width:63.96%">
+        <div class="model__info">
+          <img src="img/name-orange.png" alt="Оранжевый">
+          <p>Оранжевая эксклюзивная <br>4 вида чая <br>60х80 см</p>
+          <a class="button" href="#order">Заказать</a>
+        </div>
+      </article>
+      <article class="model">
+        <img class="model__photo" src="img/model-metal.png" alt="Заварник, цвет металлик" draggable="false" style="left:13.96%; bottom:calc(40 * var(--u)); width:71.85%">
+        <div class="model__info">
+          <img src="img/name-metal.png" alt="Металлик">
+          <p>Серебряная классическая <br>4 вида чая <br>70х80 см</p>
+          <a class="button" href="#order">Заказать</a>
+        </div>
+      </article>
+      <article class="model">
+        <img class="model__photo" src="img/model-black.png" alt="Заварник, цвет черный" draggable="false" style="left:18.02%; bottom:calc(52 * var(--u)); width:63.96%">
+        <div class="model__info">
+          <img src="img/name-black.png" alt="Черный">
+          <p>Черная классическая <br>4 вида чая <br>70х80 см</p>
+          <a class="button" href="#order">Заказать</a>
+        </div>
+      </article>
+    </div>
+    <button class="arrow arrow--prev" type="button" aria-label="Предыдущая модель">‹</button>
+    <button class="arrow arrow--next" type="button" aria-label="Следующая модель">›</button>
+  </section>
+
+  <section class="final">
+    <div class="moment moment--left">
+      <img src="img/friends.png" alt="Друзья за ужином под тёплой лампой">
+      <p>Наслаждайся вкусом <br>один или в компании <br>близких</p>
+    </div>
+    <div class="moment moment--right">
+      <img src="img/evening.png" alt="Оранжевая чайная машина на уютной кухне вечером">
+      <p>Заряжайся на целый день <br>или расслабляйся уютным <br>вечером</p>
+    </div>
+
+    <div class="order" id="order">
+      <img src="img/order-bg.png" alt="Чайная машина «Заварник» на кухне">
+      <form class="order__form">
+        <h2>Оформи уже сейчас <br>и насладись вечером</h2>
+        <input class="field field--name" type="text" placeholder="Имя" aria-label="Имя" autocomplete="name" required>
+        <input class="field field--phone" type="tel" placeholder="+7 (___) ___-__-__" aria-label="Телефон" autocomplete="tel" pattern="\+7 \(\d{3}\) \d{3}-\d{2}-\d{2}" title="Введите 10 цифр номера после +7" required>
+        <label><input type="checkbox" required checked><span>Я согласен(на) на обработку персональных данных <br>в соответствии с политикой конфиденциальности</span></label>
+        <button class="order__button" type="submit">Заказать</button>
+        <output class="order__done" aria-live="polite"></output>
+      </form>
+    </div>
+
+    <footer>
+      <p class="disclaimer">Проект является учебной работой и не имеет ничего общего с реальностью</p>
+      <p class="authors"><span>Студент: Быкова Анастасия</span><br>Куратор: Волкова Екатерина</p>
+      <img class="footer__logo" src="img/logo-orange.svg" alt="Заварник">
+      <img class="footer__school" src="img/hse.png" alt="Школа дизайна, HSE Art and Design School">
+      <a class="up" href="#top" aria-label="Наверх"><img src="img/up.png" alt=""></a>
+    </footer>
+  </section>
+
+  <script src="script.js"></script>
+  <script src="carousel.js"></script>
+  <script src="form.js"></script>
+  <script src="reveal.js"></script>
+  <script src="video.js"></script>
+  <script src="header.js"></script>
+</body>
+</html>
